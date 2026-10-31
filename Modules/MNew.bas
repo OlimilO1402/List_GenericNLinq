@@ -29,6 +29,10 @@ Public Function lambdas() As lambdas
     Set lambdas = lams
 End Function
 
+Public Function CCollection(ByVal IsHashed As Boolean, Optional Col As Collection = Nothing, Optional Name As String = "", Optional OptionBaseLBound As Long = 1) As CCollection
+    Set CCollection = New CCollection: CCollection.New_ IsHashed, Col, Name, OptionBaseLBound
+End Function
+
 Public Function PersonRnd() As Person
     Set PersonRnd = New Person: PersonRnd.New_ RndName, RndBirthD, RndArt
 End Function
