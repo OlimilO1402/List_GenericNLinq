@@ -4,7 +4,7 @@ Begin VB.Form Form1
    ClientHeight    =   7710
    ClientLeft      =   120
    ClientTop       =   465
-   ClientWidth     =   13215
+   ClientWidth     =   12495
    BeginProperty Font 
       Name            =   "Consolas"
       Size            =   9.75
@@ -17,7 +17,7 @@ Begin VB.Form Form1
    Icon            =   "Form1.frx":0000
    LinkTopic       =   "Form1"
    ScaleHeight     =   7710
-   ScaleWidth      =   13215
+   ScaleWidth      =   12495
    StartUpPosition =   3  'Windows-Standard
    Begin VB.CommandButton BtnTestFori 
       Caption         =   "Test For i"
@@ -82,7 +82,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   11880
+      Left            =   11160
       TabIndex        =   36
       Top             =   480
       Width           =   1215
@@ -99,7 +99,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   11880
+      Left            =   11160
       TabIndex        =   35
       Top             =   120
       Width           =   1215
@@ -133,10 +133,10 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   3360
+      Left            =   2880
       TabIndex        =   33
       Top             =   120
-      Width           =   1215
+      Width           =   975
    End
    Begin VB.CommandButton BtnTestvbWChar 
       Caption         =   "Test vbWChar"
@@ -192,7 +192,7 @@ Begin VB.Form Form1
    Begin VB.TextBox TxtCount 
       Alignment       =   1  'Rechts
       Height          =   345
-      Left            =   1920
+      Left            =   1200
       TabIndex        =   27
       ToolTipText     =   "The initial capacity of the inner array"
       Top             =   1320
@@ -200,10 +200,10 @@ Begin VB.Form Form1
    End
    Begin VB.ListBox List1 
       Height          =   6585
-      Left            =   4680
+      Left            =   3960
       TabIndex        =   0
       Top             =   960
-      Width           =   8535
+      Width           =   7935
    End
    Begin VB.CommandButton BtnBack 
       Caption         =   "< Back"
@@ -217,7 +217,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   10680
+      Left            =   9960
       TabIndex        =   26
       Top             =   480
       Width           =   1215
@@ -241,7 +241,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   10680
+      Left            =   9960
       TabIndex        =   24
       Top             =   120
       Width           =   1215
@@ -258,7 +258,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   9480
+      Left            =   8760
       TabIndex        =   23
       Top             =   480
       Width           =   1215
@@ -275,7 +275,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   9480
+      Left            =   8760
       TabIndex        =   22
       Top             =   120
       Width           =   1215
@@ -292,7 +292,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   8280
+      Left            =   7560
       TabIndex        =   18
       Top             =   480
       Width           =   1215
@@ -309,7 +309,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   7080
+      Left            =   6360
       TabIndex        =   21
       Top             =   480
       Width           =   1215
@@ -326,7 +326,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   5880
+      Left            =   5160
       TabIndex        =   20
       Top             =   480
       Width           =   1215
@@ -343,7 +343,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   4680
+      Left            =   3960
       TabIndex        =   19
       Top             =   480
       Width           =   1215
@@ -360,7 +360,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   8280
+      Left            =   7560
       TabIndex        =   17
       Top             =   120
       Width           =   1215
@@ -377,7 +377,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   7080
+      Left            =   6360
       TabIndex        =   16
       Top             =   120
       Width           =   1215
@@ -394,7 +394,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   5880
+      Left            =   5160
       TabIndex        =   15
       Top             =   120
       Width           =   1215
@@ -411,7 +411,7 @@ Begin VB.Form Form1
          Strikethrough   =   0   'False
       EndProperty
       Height          =   375
-      Left            =   4680
+      Left            =   3960
       TabIndex        =   14
       Top             =   120
       Width           =   1215
@@ -419,7 +419,7 @@ Begin VB.Form Form1
    Begin VB.TextBox TxtGrowSize 
       Alignment       =   1  'Rechts
       Height          =   345
-      Left            =   1920
+      Left            =   1200
       TabIndex        =   12
       ToolTipText     =   "Growing either by factor or by chunksize, or both."
       Top             =   2400
@@ -428,7 +428,7 @@ Begin VB.Form Form1
    Begin VB.TextBox TxtGrowRate 
       Alignment       =   1  'Rechts
       Height          =   345
-      Left            =   1920
+      Left            =   1200
       TabIndex        =   10
       ToolTipText     =   "Growing either by factor or by chunksize, or both."
       Top             =   2040
@@ -436,7 +436,7 @@ Begin VB.Form Form1
    End
    Begin VB.ComboBox CmbIsHashed 
       Height          =   345
-      Left            =   1920
+      Left            =   1200
       TabIndex        =   8
       Text            =   "True/False"
       Top             =   960
@@ -445,7 +445,7 @@ Begin VB.Form Form1
    Begin VB.TextBox TxtCapacity 
       Alignment       =   1  'Rechts
       Height          =   345
-      Left            =   1920
+      Left            =   1200
       TabIndex        =   7
       ToolTipText     =   "The initial capacity of the inner array"
       Top             =   1680
@@ -483,11 +483,11 @@ Begin VB.Form Form1
       Left            =   120
       TabIndex        =   2
       Top             =   120
-      Width           =   3135
+      Width           =   2655
    End
    Begin VB.ComboBox CmbDataType 
       Height          =   345
-      Left            =   1920
+      Left            =   1200
       TabIndex        =   1
       Top             =   600
       Width           =   2655
@@ -821,50 +821,50 @@ Sub AddRandom(nCount As Long)
     Randomize
     Dim dt As EDataType: dt = m_List.DataType
     Dim i As Long, u As Long: u = IIf(nCount, nCount - 1, 10 + Rnd * 40) 'zw 10 und 50 Elemente
-    Dim arr
+    Dim Arr
     Select Case dt
     Case EDataType.vbInteger, EDataType.vbUInteger:
-                        ReDim arr(0 To u) As Integer
-                        For i = 0 To u: arr(i) = Rnd * 65535 - 32768: Next
+                        ReDim Arr(0 To u) As Integer
+                        For i = 0 To u: Arr(i) = Rnd * 65535 - 32768: Next
     Case EDataType.vbLong, EDataType.vbULong:
-                        ReDim arr(0 To u) As Long
-                        For i = 0 To u: arr(i) = (Rnd - 0.5) * 2 * 2147483647: Next
+                        ReDim Arr(0 To u) As Long
+                        For i = 0 To u: Arr(i) = (Rnd - 0.5) * 2 * 2147483647: Next
     Case EDataType.vbSingle:
-                        ReDim arr(0 To u) As Single
-                        For i = 0 To u: arr(i) = (Rnd - 0.5) * 2 * 1000000: Next
+                        ReDim Arr(0 To u) As Single
+                        For i = 0 To u: Arr(i) = (Rnd - 0.5) * 2 * 1000000: Next
     Case EDataType.vbDouble:
-                        ReDim arr(0 To u) As Double
-                        For i = 0 To u: arr(i) = (Rnd - 0.5) * 2 * 100000000000#: Next
+                        ReDim Arr(0 To u) As Double
+                        For i = 0 To u: Arr(i) = (Rnd - 0.5) * 2 * 100000000000#: Next
     Case EDataType.vbCurrency, EDataType.vbLongLong, EDataType.vbULongLong:
-                        ReDim arr(0 To u) As Currency
-                        For i = 0 To u: arr(i) = (Rnd - 0.5) * 2 * 100000000000#: Next
+                        ReDim Arr(0 To u) As Currency
+                        For i = 0 To u: Arr(i) = (Rnd - 0.5) * 2 * 100000000000#: Next
     Case EDataType.vbDate:
-                        ReDim arr(0 To u) As Date
-                        For i = 0 To u: arr(i) = Now - CDate(Rnd * 100): Next
+                        ReDim Arr(0 To u) As Date
+                        For i = 0 To u: Arr(i) = Now - CDate(Rnd * 100): Next
     Case EDataType.vbBoolean:
-                        ReDim arr(0 To u) As Boolean
-                        For i = 0 To u: arr(i) = CBool(Max((Rnd - 0.5), 0)): Next
+                        ReDim Arr(0 To u) As Boolean
+                        For i = 0 To u: Arr(i) = CBool(Max((Rnd - 0.5), 0)): Next
     Case EDataType.vbByte, EDataType.vbSByte:
-                        ReDim arr(0 To u) As Byte
-                        For i = 0 To u: arr(i) = (Rnd) * 255: Next
+                        ReDim Arr(0 To u) As Byte
+                        For i = 0 To u: Arr(i) = (Rnd) * 255: Next
     Case vbDecimal:
-                        ReDim arr(0 To u)
-                        For i = 0 To u: arr(i) = CDec(Rnd * CDec(16777216)): Next
+                        ReDim Arr(0 To u)
+                        For i = 0 To u: Arr(i) = CDec(Rnd * CDec(16777216)): Next
     Case vbString:
-                        ReDim arr(0 To u) As String
-                        For i = 0 To u: arr(i) = MNew.RndName: Next
+                        ReDim Arr(0 To u) As String
+                        For i = 0 To u: Arr(i) = MNew.RndName: Next
     Case vbWChar:
-                        arr = "Dies ist ein Teststring"
+                        Arr = "Dies ist ein Teststring"
     Case vbUserDefinedType:
-                        ReDim arr(0 To u) As GridSettingsType
-                        For i = 0 To u: arr(i) = MNew.GridSettingsTypeRnd: Next
+                        ReDim Arr(0 To u) As GridSettingsType
+                        For i = 0 To u: Arr(i) = MNew.GridSettingsTypeRnd: Next
     Case vbObject:
-                        ReDim arr(0 To u) As Person
-                        For i = 0 To u: Set arr(i) = MNew.PersonRnd: Next
+                        ReDim Arr(0 To u) As Person
+                        For i = 0 To u: Set Arr(i) = MNew.PersonRnd: Next
     Case vbVariant:
-                        arr = Array(1, "eins", 123456789, 123.456798, PersonRnd, Now)
+                        Arr = Array(1, "eins", 123456789, 123.456798, PersonRnd, Now)
     End Select
-    m_List.AddRange arr
+    m_List.AddRange Arr
 End Sub
 
 Sub UpdateView(Optional OnlyInfo As Boolean = False)
@@ -902,9 +902,9 @@ Sub UpdateView(Optional OnlyInfo As Boolean = False)
         Dim i As Long: i = List1.ListIndex
         List1.Clear
         If .DataType = vbUserDefinedType Then
-            .ToListbox List1, , New lambdas, "GridSettingsTypeToStr"
+            .ToListBox List1, , New lambdas, "GridSettingsTypeToStr"
         Else
-            .ToListbox List1
+            .ToListBox List1
         End If
         If i < List1.ListCount Then
             List1.ListIndex = i
@@ -912,7 +912,7 @@ Sub UpdateView(Optional OnlyInfo As Boolean = False)
     End With
     If Not m_ListClone Is Nothing Then
         List2.Clear
-        m_ListClone.ToListbox List2
+        m_ListClone.ToListBox List2
     End If
     List1.Visible = True
     List2.Visible = True
@@ -1131,15 +1131,15 @@ Sub List2Show(bShow As Boolean)
     Dim brdr As Single: brdr = 8 * Screen.TwipsPerPixelX
     Dim l As Single: l = List1.Left
     Dim t As Single: t = List1.Top
-    Dim W As Single: W = List1.Width
+    Dim w As Single: w = List1.Width
     Dim H As Single: H = List1.Height
     If bShow Then
-        l = l + brdr + W
+        l = l + brdr + w
         List2.ZOrder 0
     Else
         List1.ZOrder 0
     End If
-    If W > 0 And H > 0 Then List2.Move l, t, W, H
+    If w > 0 And H > 0 Then List2.Move l, t, w, H
 End Sub
 Private Sub BtnBack_Click()
     Set m_ListClone = Nothing
@@ -1152,16 +1152,16 @@ Private Sub Form_Resize()
     Dim brdr As Single: brdr = 8 * Screen.TwipsPerPixelX
     Dim l As Single: l = List1.Left
     Dim t As Single: t = List1.Top
-    Dim W As Single: W = Me.ScaleWidth - l - brdr 'List1.Width
+    Dim w As Single: w = Me.ScaleWidth - l - brdr 'List1.Width
     Dim H As Single: H = Me.ScaleHeight - List1.Top - brdr
-    If W > 0 And H > 0 Then
-        List1.Move l, t, W, H
-        List2.Move l, t, W, H
+    If w > 0 And H > 0 Then
+        List1.Move l, t, w, H
+        List2.Move l, t, w, H
     End If
     If BtnBack.Enabled Then
-        l = l + W + brdr
+        l = l + w + brdr
         'W = L + W + 8 * Screen.TwipsPerPixelX
-        If W > 0 And H > 0 Then List2.Move l, t, W, H
+        If w > 0 And H > 0 Then List2.Move l, t, w, H
     End If
 End Sub
 
@@ -1175,7 +1175,7 @@ Private Sub List1_KeyUp(KeyCode As Integer, Shift As Integer)
         If i < 0 Then Exit Sub
         m_List.Remove i
         List1.Clear
-        m_List.ToListbox List1
+        m_List.ToListBox List1
         If List1.ListCount <= i Then i = List1.ListCount - 1
         List1.ListIndex = i
     End If
@@ -1197,12 +1197,12 @@ Private Sub BtnTestWhere_Click()
     MsgBox "Filling a List with 100 integers from 1 to 100"
     Set m_List = MNew.List(vbInteger)
     For i = 1 To 100:        m_List.Add i:     Next
-    List1.Clear:    m_List.ToListbox List1
+    List1.Clear:    m_List.ToListBox List1
     UpdateView
 
     Set m_List = m_List.Where(lambdas, "var_Mod_10_eq_0")
     MsgBox "Linq: List1(0-100).Where(var Mod 10 = 0).Count=" & m_List.Count
-    List1.Clear:    m_List.ToListbox List1
+    List1.Clear:    m_List.ToListBox List1
     UpdateView
     
     Randomize
@@ -1210,12 +1210,12 @@ Private Sub BtnTestWhere_Click()
     MsgBox "Filling a List with 500 random strings"
     Set m_List = MNew.List(vbString)
     For i = 1 To 500: m_List.Add MNew.RndName: Next
-    List1.Clear:    m_List.ToListbox List1
+    List1.Clear:    m_List.ToListBox List1
     UpdateView
     
     Set m_List = m_List.Where(lambdas, "var_beginswith_A")
     MsgBox "Linq: List2=List1(101 Rnd str).Where(var beginswith ""A"")" & vbCrLf & "List2.Count=" & m_List.Count & "; List2.Item(0)=" & m_List.Item(0)
-    List1.Clear:    m_List.ToListbox List1
+    List1.Clear:    m_List.ToListBox List1
     UpdateView
     
     
@@ -1223,7 +1223,7 @@ End Sub
 
 Private Sub BtnTestvbWChar_Click()
     Dim li As List: Set li = MNew.List(vbWChar, "ABCDEFGHIJKLMNOPQRSTUVWXYZ")
-    List1.Clear: li.ToListbox List1
+    List1.Clear: li.ToListBox List1
     MsgBox CLStr(li)
 End Sub
 
@@ -1442,60 +1442,60 @@ Private Sub BtnStack_Click()
     '
     List1.Clear
     Dim st As Stack: Set st = MNew.Stack(vbObject)
-    Dim P1 As Person, P2 As Person
+    Dim p1 As Person, p2 As Person
     
-    Set P1 = MNew.PersonRnd
-    List1.AddItem "p1 = New Person(Name:=" & P1.Name & ")"
-    
-    List1.AddItem "Stack.Push p1"
-    st.Push P1
-    
-    List1.AddItem "p2 = Stack.Peek"
-    Set P2 = st.Peek
-    List1.AddItem "p2.Name = " & P2.Name
-    
-    Set P1 = MNew.PersonRnd
-    List1.AddItem "p1 = New Person(Name:=" & P1.Name & ")"
+    Set p1 = MNew.PersonRnd
+    List1.AddItem "p1 = New Person(Name:=" & p1.Name & ")"
     
     List1.AddItem "Stack.Push p1"
-    st.Push P1
+    st.Push p1
     
     List1.AddItem "p2 = Stack.Peek"
-    Set P2 = st.Peek
-    List1.AddItem "p2.Name = " & P2.Name
+    Set p2 = st.Peek
+    List1.AddItem "p2.Name = " & p2.Name
     
-    Set P1 = MNew.PersonRnd
-    st.Push P1
-    List1.AddItem "Stack.Push New Person(Name:=" & P1.Name & ")"
+    Set p1 = MNew.PersonRnd
+    List1.AddItem "p1 = New Person(Name:=" & p1.Name & ")"
     
-    Set P1 = MNew.PersonRnd
-    st.Push P1
-    List1.AddItem "Stack.Push New Person(Name:=" & P1.Name & ")"
+    List1.AddItem "Stack.Push p1"
+    st.Push p1
     
-    Set P1 = MNew.PersonRnd
-    st.Push P1
-    List1.AddItem "Stack.Push New Person(Name:=" & P1.Name & ")"
+    List1.AddItem "p2 = Stack.Peek"
+    Set p2 = st.Peek
+    List1.AddItem "p2.Name = " & p2.Name
+    
+    Set p1 = MNew.PersonRnd
+    st.Push p1
+    List1.AddItem "Stack.Push New Person(Name:=" & p1.Name & ")"
+    
+    Set p1 = MNew.PersonRnd
+    st.Push p1
+    List1.AddItem "Stack.Push New Person(Name:=" & p1.Name & ")"
+    
+    Set p1 = MNew.PersonRnd
+    st.Push p1
+    List1.AddItem "Stack.Push New Person(Name:=" & p1.Name & ")"
         
     List1.AddItem "Stack.Count=" & st.Count
     
-    Set P2 = st.Pop
-    List1.AddItem "p2 = Stack.Pop: p2.Name=" & P2.Name
+    Set p2 = st.Pop
+    List1.AddItem "p2 = Stack.Pop: p2.Name=" & p2.Name
     List1.AddItem "Stack.Count=" & st.Count
     
-    Set P2 = st.Pop
-    List1.AddItem "p2 = Stack.Pop: p2.Name=" & P2.Name
+    Set p2 = st.Pop
+    List1.AddItem "p2 = Stack.Pop: p2.Name=" & p2.Name
     List1.AddItem "Stack.Count=" & st.Count
     
-    Set P2 = st.Pop
-    List1.AddItem "p2 = Stack.Pop: p2.Name=" & P2.Name
+    Set p2 = st.Pop
+    List1.AddItem "p2 = Stack.Pop: p2.Name=" & p2.Name
     List1.AddItem "Stack.Count=" & st.Count
     
-    Set P2 = st.Pop
-    List1.AddItem "p2 = Stack.Pop: p2.Name=" & P2.Name
+    Set p2 = st.Pop
+    List1.AddItem "p2 = Stack.Pop: p2.Name=" & p2.Name
     List1.AddItem "Stack.Count=" & st.Count
     
-    Set P2 = st.Pop
-    List1.AddItem "p2 = Stack.Pop: p2.Name=" & P2.Name
+    Set p2 = st.Pop
+    List1.AddItem "p2 = Stack.Pop: p2.Name=" & p2.Name
     List1.AddItem "Stack.Count=" & st.Count
     
 End Sub
@@ -1506,35 +1506,35 @@ Private Sub BtnQueue_Click()
     'a Queue is like a billardstick, like a cache, like a waiting line, like a FiFo First-in-First-out
     
     Dim qu As Queue: Set qu = MNew.Queue(vbObject)
-    Dim P1 As Person, P2 As Person
+    Dim p1 As Person, p2 As Person
     
-    Set P1 = MNew.PersonRnd
-    MsgBox "New Person p1, Name=" & P1.Name
-    qu.Enqueue P1
+    Set p1 = MNew.PersonRnd
+    MsgBox "New Person p1, Name=" & p1.Name
+    qu.Enqueue p1
     MsgBox "Queue.Enqueue p1"
-    Set P2 = qu.Peek
-    MsgBox "p2 = Queue.Peek: p2.Name = " & P2.Name
+    Set p2 = qu.Peek
+    MsgBox "p2 = Queue.Peek: p2.Name = " & p2.Name
     
-    Set P1 = MNew.PersonRnd
-    MsgBox "New Person p1, Name=" & P1.Name
-    qu.Enqueue P1
+    Set p1 = MNew.PersonRnd
+    MsgBox "New Person p1, Name=" & p1.Name
+    qu.Enqueue p1
     MsgBox "Queue.Enqueue p1"
-    Set P2 = qu.Peek
-    MsgBox "p2 = Queue.Peek: p2.Name = " & P2.Name
+    Set p2 = qu.Peek
+    MsgBox "p2 = Queue.Peek: p2.Name = " & p2.Name
     
-    Set P1 = MNew.PersonRnd
-    MsgBox "New Person p1, Name=" & P1.Name
-    qu.Enqueue P1
+    Set p1 = MNew.PersonRnd
+    MsgBox "New Person p1, Name=" & p1.Name
+    qu.Enqueue p1
     MsgBox "Queue.Enqueue p1"
-    Set P2 = qu.Peek
-    MsgBox "p2 = Queue.Peek: p2.Name = " & P2.Name
+    Set p2 = qu.Peek
+    MsgBox "p2 = Queue.Peek: p2.Name = " & p2.Name
     
-    Set P1 = MNew.PersonRnd
-    MsgBox "New Person p1, Name=" & P1.Name
-    qu.Enqueue P1
+    Set p1 = MNew.PersonRnd
+    MsgBox "New Person p1, Name=" & p1.Name
+    qu.Enqueue p1
     MsgBox "Queue.Enqueue p1"
-    Set P2 = qu.Peek
-    MsgBox "p2 = Queue.Peek: p2.Name = " & P2.Name
+    Set p2 = qu.Peek
+    MsgBox "p2 = Queue.Peek: p2.Name = " & p2.Name
     
     MsgBox "Queue.Count: " & qu.Count
     
